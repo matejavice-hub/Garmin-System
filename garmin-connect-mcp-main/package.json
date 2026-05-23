@@ -13,6 +13,9 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
+    "app:dev": "vite --config app/vite.config.ts",
+    "app:build": "vite build --config app/vite.config.ts",
+    "app:preview": "vite preview --config app/vite.config.ts",
     "start": "node build/index.js",
     "setup": "node build/setup.js",
     "prepublishOnly": "tsup"
@@ -31,16 +34,24 @@
     "@modelcontextprotocol/sdk": "^1.12.1",
     "axios": "^1.7.9",
     "axios-cookiejar-support": "^5.0.5",
+    "lucide-react": "^1.16.0",
     "oauth-1.0a": "^2.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "recharts": "^3.8.1",
     "tough-cookie": "^5.1.2",
     "zod": "^3.24.2"
   },
   "devDependencies": {
     "@types/node": "^22.13.4",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
     "@types/tough-cookie": "^4.0.5",
+    "@vitejs/plugin-react": "^5.1.4",
     "dotenv": "^17.3.1",
     "tsup": "^8.5.1",
     "typescript": "^5.7.3",
+    "vite": "^7.3.1",
     "vitest": "^4.0.18"
   }
 }
